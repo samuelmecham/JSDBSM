@@ -1,0 +1,27 @@
+p {
+  font-size: larger; /* Console warning: Invalid property value  2 es  */
+}
+
+h1 {
+  font-size: 23px;/* the p and x wer swaped and thare was no - */
+  color: purple;
+}
+
+.contianer {
+  color: red; /*spelling eror */
+  width: 500px;
+  height: 500px;
+  /* background should be the same as #output  i changed it to the same as the output bg color */
+  background-color: #f0f0f0;
+}
+
+#output {
+  color: #000;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+  padding: 10px;  /* u insted of an e*/
+  border: 1px solid #000;
+  background-color: #f0f0f0;
+}
